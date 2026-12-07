@@ -20,8 +20,3 @@ Aplikasi belajar bahasa Mandarin yang dapat digunakan di PC maupun Android. Slog
 - Fitur sinkronisasi akun/obrolan AI bawaan proyek asal bergantung pada lingkungan Claude yang mendukung `window.claude`; fitur tersebut tidak otomatis aktif pada file HTML mandiri atau hosting biasa.
 - Suara memakai Speech Synthesis browser. Ketersediaan suara Mandarin bergantung pada perangkat.
 - Pengenalan suara memerlukan browser yang mendukung Web Speech API dan izin mikrofon.
-
-## Catatan versi
-- Tema terang menjadi tema awal; tema gelap tetap tersedia di Pengaturan.
-- Label menu **Atur** diganti menjadi **Pengaturan**.
-- Identitas aplikasi diperbarui menjadi **HanziGo**.
