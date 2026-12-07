@@ -1,0 +1,14 @@
+{
+  "name": "HanziGo — Belajar Mandarin di Mana Saja",
+  "short_name": "HanziGo",
+  "description": "Belajar bahasa Mandarin dengan fleksibel, kapan saja dan di mana saja.",
+  "lang": "id",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f6ef",
+  "theme_color": "#f7f6ef",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
