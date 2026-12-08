@@ -17,7 +17,8 @@ Aplikasi belajar bahasa Mandarin yang dapat digunakan di PC maupun Android. Slog
 ## Data & privasi
 - Progres, pengaturan, kosakata pribadi, dan hasil simulasi disimpan di `localStorage` browser/perangkat.
 - Gunakan **Pengaturan → Cadangan manual** untuk mengekspor atau memulihkan progres antarperangkat.
-- **Roleplay percakapan harian** menyediakan lima skenario per tingkat HSK 1–6, masing-masing dengan lima giliran percakapan, pilihan respons, pinyin, arti, dan audio browser; materi roleplay tersedia offline dan tidak memakai AI.
+- **Roleplay percakapan harian** menyediakan enam skenario per tingkat HSK 1–6, dengan lima atau tujuh giliran percakapan, pilihan respons, pinyin, arti, dan audio browser. Skenario cakupan melatih kosakata representatif tiap tingkat dan seluruh pola tata bahasa yang tersedia di aplikasi; materi tersedia offline dan tidak memakai AI.
+- **Impor Anki** menerima ekspor Notes in Plain Text (`.txt`) atau `.csv`, termasuk pemisah dan nama kolom dari metadata Anki. Kolom Hanzi dan arti wajib, pinyin opsional; berkas `.apkg` tidak didukung.
 - Fitur sinkronisasi akun/obrolan AI bawaan proyek asal bergantung pada lingkungan Claude yang mendukung `window.claude`; fitur tersebut tidak otomatis aktif pada file HTML mandiri atau hosting biasa.
 - Suara memakai Speech Synthesis browser. Ketersediaan suara Mandarin bergantung pada perangkat.
 - Pengenalan suara memerlukan browser yang mendukung Web Speech API dan izin mikrofon.
